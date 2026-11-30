@@ -483,10 +483,6 @@ ul {
     padding: 32px 32px 80px;
   }
 
-  .header-container {
-    padding-inline: 0;
-  }
-
   .hero-container {
     width: 100%;
     max-width: 720px;
@@ -587,44 +583,6 @@ ul {
   /* Header */
   #hero {
     padding: 24px max(24px, calc((100% - 1200px) / 2)) 96px;
-  }
-
-  .menu-icon {
-    display: none;
-  }
-
-  .nav-links {
-    display: flex;
-    align-items: center;
-    gap: 32px;
-  }
-
-  .nav-links a {
-    color: var(--color-neutral-white);
-    font-size: var(--font-size-body-sm);
-    line-height: var(--line-height-body-sm);
-    font-weight: var(--font-weight-medium);
-  }
-
-  .nav-links a.active {
-    color: var(--color-button);
-  }
-
-  .nav-links a:hover {
-    color: var(--color-button);
-  }
-
-  .header-phone {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 20px;
-    border-radius: 999px;
-    background-color: var(--color-button);
-    color: var(--color-black);
-    font-size: var(--font-size-body-sm);
-    line-height: var(--line-height-body-sm);
-    font-weight: var(--font-weight-semibold);
   }
 
   /* Hero: text left, photo card right */
