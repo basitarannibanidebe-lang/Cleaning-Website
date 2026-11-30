@@ -1,39 +1,7 @@
-/* ---------- Hero ---------- */
 #hero {
   background: linear-gradient(180deg, var(--color-primary) 0%, #2f5a3a 100%);
   padding: var(--section-space) 16px 64px;
-}
-
-.header-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-inline: 16px;
-}
-
-.logo {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-}
-
-.logo-container {
-  width: 32px;
-  height: 32px;
-  overflow: hidden;
-}
-
-.menu-icon {
-  width: 28px;
-  background: none;
-  border: 0;
-  cursor: pointer;
-}
-
-/* desktop-only header items */
-.nav-links,
-.header-phone {
-  display: none;
+  background-color: var(--color-primary);
 }
 
 .hero-container {
@@ -56,7 +24,8 @@
   align-items: center;
   gap: 8px;
   padding: 8px 14px;
-  border: 1px solid color-mix(in srgb, var(--color-neutral-white) 50%, transparent);
+  border: 1px solid
+    color-mix(in srgb, var(--color-neutral-white) 50%, transparent);
   border-radius: 999px;
   color: var(--color-neutral-white);
   font-size: var(--font-size-body-sm);
