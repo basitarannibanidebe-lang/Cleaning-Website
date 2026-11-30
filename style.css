@@ -1,7 +1,6 @@
 #hero {
   background: linear-gradient(180deg, var(--color-primary) 0%, #2f5a3a 100%);
   padding: var(--section-space) 16px 64px;
-  background-color: var(--color-primary);
 }
 
 .hero-container {
