@@ -75,6 +75,10 @@ body {
   font-family: var(--font-family);
 }
 
+a {
+  text-decoration: none;
+}
+
 .body-18-semibold {
   font-weight: var(--font-weight-semibold);
   font-size: var(--font-size-body-md);
@@ -87,4 +91,97 @@ body {
   font-size: 18px;
   line-height: 30px;
   color: var(--color-neutral-white);
+}
+
+header {
+  background-color: var(--color-primary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: var(--section-space);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 16px;
+}
+
+.logo {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.logo-container {
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+}
+
+.menu-icon {
+  width: 28px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+/* desktop-only header items */
+.nav-links,
+.header-phone {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .header-container {
+    padding-inline: 0;
+  }
+}
+
+/* =====================================================
+   DESKTOP  (1024px and up)
+   ===================================================== 
+*/
+
+@media screen and (min-width: 1024px) {
+  .menu-icon {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  .nav-links a {
+    color: var(--color-neutral-white);
+    font-size: var(--font-size-body-sm);
+    line-height: var(--line-height-body-sm);
+    font-weight: var(--font-weight-medium);
+  }
+
+  .nav-links a.active {
+    color: var(--color-button);
+  }
+
+  .nav-links a:hover {
+    color: var(--color-button);
+  }
+
+  .header-phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background-color: var(--color-button);
+    color: var(--color-black);
+    font-size: var(--font-size-body-sm);
+    line-height: var(--line-height-body-sm);
+    font-weight: var(--font-weight-semibold);
+  }
 }
