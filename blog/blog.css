@@ -35,3 +35,127 @@
   right: -140px;
   display: block;
 }
+
+.blog-page-section {
+  background: #f3f4f6;
+  padding: 48px 16px;
+}
+.blog-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.blog-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-radius: 16px;
+  background-color: var(--color-neutral-white);
+  width: 344px;
+  height: 436px;
+}
+.blog-card-image {
+  overflow: hidden;
+  height: 300px;
+}
+.blog-card-image img {
+  object-fit: cover;
+  height: 100%;
+  object-position: center;
+}
+.blog-text-wrap {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.date-and-minute {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+.date div {
+  width: 24px;
+  height: auto;
+}
+.minute {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+.minute div {
+  width: 24px;
+  height: auto;
+}
+.blog-text-wrap > p {
+  font-weight: 500;
+  font-size: 20px;
+}
+.cta-section{
+  color: var(--color-neutral-white);
+  padding: 48px 16px;
+}
+.cta-container{
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  padding: 48px 16px 0 16px;
+  background: #1C392E;
+}
+.cta-text{
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.cta-text-wrap{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.cta-text-wrap h2{
+  font-weight: 600;
+  font-size: 22px;
+}
+.cta-text-wrap p{
+  font-weight: 400;
+  font-size: 14px;
+}
+.group-btn{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+.green-btn button{
+  width: 311px;
+  padding: 12px 24px;
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background-color: #C4E93A;
+  border: none;
+  border-radius: 50px;
+}
+.trans-btn button{
+  width: 311px;
+  padding: 12px 24px;
+  background-color: #1C392E;
+  color:var(--color-neutral-white);
+  border: 2px solid white;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 400;
+}
+.green-btn button p{
+  font-weight: 400;
+  font-size:14px;
+}
