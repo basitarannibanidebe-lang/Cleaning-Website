@@ -79,6 +79,7 @@
 .cta {
   padding-block: 56px;
   background: var(--color-white);
+  color: var(--color-neutral-white);
 }
 
 .cta__card {
